@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Multi Accessory for Roblox",
+  "version": "0.9.6",
+  "description": "ใส่ accessory ซ้อนกันได้หลายชิ้นในหน้า avatar และแสดงเครื่องหมายถูกให้ตรงกับของจริง (ไม่เป็นทางการ)",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.roblox.com/my/avatar*",
+        "https://www.roblox.com/*/my/avatar*"
+      ],
+      "js": ["hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
